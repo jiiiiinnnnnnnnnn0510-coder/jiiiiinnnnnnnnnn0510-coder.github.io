@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="신미령의 공공데이터 웹 프로젝트 포트폴리오">
+  <title>신미령 | 웹 프로젝트 포트폴리오</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@latest/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="./style.css" rel="stylesheet">
+</head>
+<body id="top">
+  <header class="site-header">
+    <nav class="container masthead" aria-label="주 메뉴">
+      <a class="brand" href="#top">신미령</a>
+      <ul id="menu">
+        <li><a href="#about">소개</a></li>
+        <li><a href="#projects">프로젝트</a></li>
+        <li><a href="#skills">사용 기술</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <!-- Lead, About, Projects and Skills adapted from Dev Portfolio v1. -->
+    <section id="lead" aria-labelledby="lead-title">
+      <div id="lead-content" class="container">
+        <p class="lead-context">한경국립대학교 · 응용생명공학 / 컴퓨터공학 연계전공</p>
+        <h1 id="lead-title">공공데이터로 만든<br>생활 속 웹 서비스</h1>
+        <p>대기질을 확인하고, 서울의 문화행사와 공공도서관을 찾는<br class="desktop-break"> 세 가지 웹 프로젝트를 만들었습니다.</p>
+        <a class="primary-link" href="#projects">프로젝트 보기 <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <section id="about" class="container about-section" aria-labelledby="about-title">
+      <h2 id="about-title">소개</h2>
+      <p>응용생명공학을 전공하고 컴퓨터공학을 연계전공하는 신미령입니다. 웹프로그래밍 실습에서 Open API로 받은 정보를 목적에 맞게 정리하고, 지도와 검색 화면에서 확인할 수 있도록 구현했습니다.</p>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 id="projects-title">프로젝트</h2>
+        <div class="projects-grid">
+          <article class="project">
+            <img src="./images/air.webp" alt="부산 지역의 지도와 대기오염 측정표" width="1000" height="500">
+            <div class="project-body">
+              <h3>Air Pollution Inquiry Mashup</h3>
+              <p>시도별 대기질 관측 결과와 PM10 예보를 지도 옆에서 확인합니다.</p>
+              <details><summary>결과 해석</summary><p>부산을 선택하면 지도가 부산의 대표 위치로 이동합니다. 실시간 측정표는 측정소의 관측 시각과 오염 등급을, 예보표는 대상일과 지역별 예상 등급을 보여 줍니다.</p></details>
+              <a class="project-link" href="https://alfudweather.netlify.app/" target="_blank" rel="noopener">대기오염 조회 열기 <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="project">
+            <img src="./images/events.webp" alt="서울시 문화행사 검색 결과와 공연 포스터" width="1000" height="500">
+            <div class="project-body">
+              <h3>서울시 문화행사 알리미 PWA</h3>
+              <p>공연 분야를 선택해 행사 일정과 장소를 찾고, 조회한 목록을 오프라인에서도 검색합니다.</p>
+              <details><summary>결과 해석</summary><p>무용 분야에서 행사 제목과 기간, 장소를 확인했습니다. 온라인에서 받은 행사 19,794건이 캐시에 저장되어 이전 목록을 오프라인에서 불러올 수 있습니다.</p></details>
+              <a class="project-link" href="https://library2023720113.netlify.app/" target="_blank" rel="noopener">문화행사 알리미 열기 <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="project">
+            <img src="./images/library.webp" alt="카카오맵의 도서관 마커와 검색 목록" width="1000" height="500">
+            <div class="project-body">
+              <h3>카카오맵 서울시 공공도서관 검색</h3>
+              <p>자치구별 도서관 목록을 검색하고 지도에서 위치와 휴관일을 확인합니다.</p>
+              <details><summary>결과 해석</summary><p>강남구를 검색하면 목록에는 강남구 소속 도서관이 나오고, 지도에는 중심점에서 반경 3km 안의 도서관이 표시됩니다. 검색 기준에 따라 두 영역의 결과 건수가 다를 수 있습니다.</p></details>
+              <a class="project-link" href="https://alfud2023.netlify.app/" target="_blank" rel="noopener">도서관 검색 열기 <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="skills" class="container skills-section" aria-labelledby="skills-title">
+      <h2 id="skills-title">사용 기술</h2>
+      <p>HTML · CSS · JavaScript · Bootstrap · Open API · Kakao Maps · PWA</p>
+    </section>
+  </main>
+  <footer>
+    <div class="container footer-inner">
+      <span>신미령</span>
+      <a href="https://github.com/RyanFitzgerald/devportfolio">템플릿 출처 · Dev Portfolio</a>
+    </div>
+  </footer>
+</body>
+</html>
